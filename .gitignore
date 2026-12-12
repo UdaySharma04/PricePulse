@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Build & Runtime
+frontend/dist/
+backend/price_pulse.db
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
