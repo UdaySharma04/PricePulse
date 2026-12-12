@@ -118,6 +118,7 @@ def _build_all_recommendations(conn) -> List[Dict[str, Any]]:
     return recs
 
 
+@app.get("/")
 @app.get("/api/health")
 def health():
     return {"status": "ok", "service": "Price Pulse API"}
