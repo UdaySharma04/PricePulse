@@ -38,6 +38,10 @@ def on_startup():
         conn.close()
 
 
+# Also ensure DB is initialized on serverless cold starts (e.g. Vercel)
+on_startup()
+
+
 class ProductIn(BaseModel):
     sku: str
     product_name: str
